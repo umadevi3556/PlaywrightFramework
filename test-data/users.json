@@ -1,0 +1,6 @@
+{
+  "invalidUser": {
+    "username": "invalid_demo_user",
+    "password": "incorrect_password"
+  }
+}

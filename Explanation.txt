@@ -1,0 +1,32 @@
+Folder/file	Responsibility
+tests/	Test scenarios and assertions
+pages/	Page Object Model classes and locators
+fixtures/	Browser/page setup and dependency injection
+utils/	Common reusable methods, logging, helpers
+test-data/	External test data
+config/	Environment-specific configuration
+reports/	HTML execution reports
+test-results/	Screenshots, videos, traces, attachments
+.github/workflows/	CI/CD automation
+.env	Environment variables and credentials
+playwright.config.ts	Browser, timeout, retries, projects, reporting
+test-data/	JSON/Excel test data management
+config/	Dev, QA, UAT environment settings
+components/	Reusable navbar, footer, modal components
+api/	API setup, validation and test-data creation
+types/	TypeScript interfaces and custom types
+constants/	URLs, messages, selectors-independent constants
+.github/workflows/	GitHub Actions CI/CD
+
+
+Mandatory folders to explain in interviews:
+tests/	Test scenarios and assertions
+pages/	Page Object Model classes and locators
+fixtures/	Browser/page setup and dependency injection
+utils/	Common reusable methods, logging, helpers
+test-data/	External test data
+config/	Environment-specific configuration
+reports/	HTML execution reports
+test-results/	Screenshots, videos, traces, attachments
+playwright.config.ts	Browser, timeout, retries, projects, reporting
+test-data/	JSON/Excel test data management
